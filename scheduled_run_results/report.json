@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-24T00:30:30.604517+00:00",
+  "generated_at": "2026-12-01T03:22:54.171368+00:00",
   "branches": {
     "growth": {
       "initial_capital": 1000000.0,
       "inception_date": "2026-06-10",
-      "nav": 929871.85,
-      "cash": 155288.38,
-      "total_pnl": -70128.15000000002,
-      "total_return_pct": -0.07012815000000003,
+      "nav": 950820.05,
+      "cash": 110116.79,
+      "total_pnl": -49179.94999999995,
+      "total_return_pct": -0.04917994999999995,
       "nav_series": [
         {
           "date": "2026-06-15",
@@ -799,161 +799,187 @@
           "cash": 155288.38,
           "unrealized_pnl": -12865.8,
           "realized_pnl": -57262.35
+        },
+        {
+          "date": "2026-11-24",
+          "nav": 929871.85,
+          "cash": 155288.38,
+          "unrealized_pnl": -12865.8,
+          "realized_pnl": -57262.35
+        },
+        {
+          "date": "2026-11-25",
+          "nav": 938264.3,
+          "cash": 155288.38,
+          "unrealized_pnl": -4473.35,
+          "realized_pnl": -57262.35
+        },
+        {
+          "date": "2026-11-26",
+          "nav": 938264.3,
+          "cash": 155288.38,
+          "unrealized_pnl": -4473.35,
+          "realized_pnl": -57262.35
+        },
+        {
+          "date": "2026-11-27",
+          "nav": 952060.9,
+          "cash": 155288.38,
+          "unrealized_pnl": 9323.25,
+          "realized_pnl": -57262.35
+        },
+        {
+          "date": "2026-11-30",
+          "nav": 950820.05,
+          "cash": 110116.79,
+          "unrealized_pnl": 1724.4,
+          "realized_pnl": -50904.35
         }
       ],
       "holdings": [
         {
-          "price": 635.47998046875,
+          "price": 663.77001953125,
           "symbol": "MA",
-          "weight": 0.06830150726586387,
+          "weight": 0.0697703360142724,
           "quantity": 99.9428,
           "cost_basis": 52836.21,
-          "market_value": 63511.64859199219,
-          "unrealized_pnl": 10675.438591992192
+          "market_value": 66339.03430800782,
+          "unrealized_pnl": 13502.824308007817
         },
         {
-          "price": 139.25,
-          "symbol": "TJX",
-          "weight": 0.05634458602531282,
-          "quantity": 376.2531,
-          "cost_basis": 52419.43,
-          "market_value": 52393.244175,
-          "unrealized_pnl": -26.185825000000477
+          "price": 487.20001220703125,
+          "symbol": "MSFT",
+          "weight": 0.06195574695526411,
+          "quantity": 120.9129,
+          "cost_basis": 59813.15,
+          "market_value": 58908.766355987544,
+          "unrealized_pnl": -904.3836440124578
         },
         {
-          "price": 1364.5999755859375,
+          "price": 168.38999938964844,
+          "symbol": "PLTR",
+          "weight": 0.061955746531934724,
+          "quantity": 349.8353,
+          "cost_basis": 60574.1,
+          "market_value": 58908.76595347748,
+          "unrealized_pnl": -1665.3340465225192
+        },
+        {
+          "price": 95.94000244140625,
+          "symbol": "KO",
+          "weight": 0.06195574415881137,
+          "quantity": 614.0167,
+          "cost_basis": 58938.23,
+          "market_value": 58908.76369706421,
+          "unrealized_pnl": -29.466302935790736
+        },
+        {
+          "price": 331.70001220703125,
+          "symbol": "GE",
+          "weight": 0.06195574155144293,
+          "quantity": 177.5965,
+          "cost_basis": 58938.22,
+          "market_value": 58908.761217926025,
+          "unrealized_pnl": -29.45878207397618
+        },
+        {
+          "price": 322.30999755859375,
+          "symbol": "JPM",
+          "weight": 0.06195573964872425,
+          "quantity": 182.7705,
+          "cost_basis": 62994.64,
+          "market_value": 58908.75940878296,
+          "unrealized_pnl": -4085.880591217043
+        },
+        {
+          "price": 1394.3199462890625,
           "symbol": "LLY",
-          "weight": 0.0549873103143772,
+          "weight": 0.05494704297230562,
           "quantity": 37.4697,
           "cost_basis": 45345.45,
-          "market_value": 51131.1517052124,
-          "unrealized_pnl": 5785.7017052124065
+          "market_value": 52244.75009146729,
+          "unrealized_pnl": 6899.300091467296
         },
         {
-          "price": 306.8999938964844,
+          "price": 138.75,
+          "symbol": "TJX",
+          "weight": 0.05490536056719765,
+          "quantity": 376.2531,
+          "cost_basis": 52419.43,
+          "market_value": 52205.117625,
+          "unrealized_pnl": -214.31237500000134
+        },
+        {
+          "price": 315.8500061035156,
           "symbol": "AXP",
-          "weight": 0.05338346922583212,
+          "weight": 0.05372984296115368,
           "quantity": 161.7458,
           "cost_basis": 54216.94,
-          "market_value": 49639.78503278198,
-          "unrealized_pnl": -4577.154967218019
+          "market_value": 51087.41191721802,
+          "unrealized_pnl": -3129.5280827819806
         },
         {
-          "price": 449.0400085449219,
+          "price": 466.5199890136719,
           "symbol": "AMGN",
-          "weight": 0.05242941079549886,
+          "weight": 0.05327027808926136,
           "quantity": 108.5708,
           "cost_basis": 47944.14,
-          "market_value": 48752.63295972901,
-          "unrealized_pnl": 808.4929597290102
+          "market_value": 50650.44842320557,
+          "unrealized_pnl": 2706.30842320557
         },
         {
-          "price": 349.0799865722656,
-          "symbol": "AAPL",
-          "weight": 0.0516300014593781,
-          "quantity": 137.5309,
-          "cost_basis": 43466.37,
-          "market_value": 48009.28472527161,
-          "unrealized_pnl": 4542.914725271607
-        },
-        {
-          "price": 409.3999938964844,
+          "price": 428.75,
           "symbol": "V",
-          "weight": 0.05108818538429328,
+          "weight": 0.05232407336403554,
           "quantity": 116.0368,
           "cost_basis": 37643.44,
-          "market_value": 47505.46521176758,
-          "unrealized_pnl": 9862.025211767577
+          "market_value": 49750.778,
+          "unrealized_pnl": 12107.337999999996
         },
         {
-          "price": 100.7300033569336,
+          "price": 105.55999755859375,
           "symbol": "NEM",
-          "weight": 0.0503134248596927,
+          "weight": 0.05156430536514556,
           "quantity": 464.4598,
           "cost_basis": 50693.23,
-          "market_value": 46785.0372131607,
-          "unrealized_pnl": -3908.192786839303
+          "market_value": 49028.37535406494,
+          "unrealized_pnl": -1664.8546459350619
         },
         {
-          "price": 597.5999755859375,
+          "price": 633.469970703125,
           "symbol": "META",
-          "weight": 0.048679876720493384,
+          "weight": 0.05046493270646589,
           "quantity": 75.7464,
           "cost_basis": 47944.16,
-          "market_value": 45266.046790722656,
-          "unrealized_pnl": -2678.113209277348
+          "market_value": 47983.069788867186,
+          "unrealized_pnl": 38.909788867182215
         },
         {
-          "price": 194.77000427246094,
+          "price": 199.02000427246094,
           "symbol": "RTX",
-          "weight": 0.04641891577548134,
+          "weight": 0.04638680038468667,
           "quantity": 221.6134,
           "cost_basis": 43199.63,
-          "market_value": 43163.6428648346,
-          "unrealized_pnl": -35.987135165400105
+          "market_value": 44105.4998148346,
+          "unrealized_pnl": 905.8698148346011
         },
         {
-          "price": 96.80000305175781,
-          "symbol": "CSCO",
-          "weight": 0.04527394834465946,
-          "quantity": 434.9067,
-          "cost_basis": 47944.16,
-          "market_value": 42098.96988722992,
-          "unrealized_pnl": -5845.190112770084
-        },
-        {
-          "price": 288.45001220703125,
-          "symbol": "ABBV",
-          "weight": 0.04497719865412355,
-          "quantity": 144.9923,
-          "cost_basis": 35735.27,
-          "market_value": 41823.030704925535,
-          "unrealized_pnl": 6087.760704925538
-        },
-        {
-          "price": 77.41000366210938,
+          "price": 79.27999877929688,
           "symbol": "APH",
-          "weight": 0.0445910772190053,
+          "weight": 0.04466211427356192,
           "quantity": 535.6412,
           "cost_basis": 67817.74,
-          "market_value": 41463.98725357666,
-          "unrealized_pnl": -26353.752746423343
+          "market_value": 42465.63368214112,
+          "unrealized_pnl": -25352.10631785889
         },
         {
-          "price": 178.30999755859375,
+          "price": 182.1300048828125,
           "symbol": "ANET",
-          "weight": 0.04242959153027254,
+          "weight": 0.04238375432521038,
           "quantity": 221.2668,
           "cost_basis": 37660.15,
-          "market_value": 39454.08256779785,
-          "unrealized_pnl": 1793.9325677978486
-        },
-        {
-          "price": 316.6600036621094,
-          "symbol": "JPM",
-          "weight": 0.0416183666221004,
-          "quantity": 122.2123,
-          "cost_basis": 43466.36,
-          "market_value": 38699.74736555481,
-          "unrealized_pnl": -4766.612634445191
-        },
-        {
-          "price": 492.5,
-          "symbol": "MSFT",
-          "weight": 0.04085591008660433,
-          "quantity": 77.1386,
-          "cost_basis": 38475.65,
-          "market_value": 37990.7605,
-          "unrealized_pnl": -484.8895000000048
-        },
-        {
-          "price": 159.36000061035156,
-          "symbol": "PLTR",
-          "weight": 0.039677454319462346,
-          "quantity": 231.5195,
-          "cost_basis": 40640.94,
-          "market_value": 36894.94766130829,
-          "unrealized_pnl": -3745.9923386917144
+          "market_value": 40299.32336440429,
+          "unrealized_pnl": 2639.1733644042906
         }
       ],
       "trades": [
@@ -2268,6 +2294,70 @@
           "quantity": 376.2531,
           "price": 139.3196,
           "notional": 52419.43139076001
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "AAPL",
+          "side": "sell",
+          "quantity": 137.5309,
+          "price": 353.823,
+          "notional": 48661.5956307
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "ABBV",
+          "side": "sell",
+          "quantity": 144.9923,
+          "price": 290.9545,
+          "notional": 42186.16215035
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "CSCO",
+          "side": "sell",
+          "quantity": 434.9067,
+          "price": 98.0809,
+          "notional": 42656.04055203
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "GE",
+          "side": "buy",
+          "quantity": 177.5965,
+          "price": 331.8659,
+          "notional": 58938.22230935
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "JPM",
+          "side": "buy",
+          "quantity": 60.5582,
+          "price": 322.4712,
+          "notional": 19528.27542384
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "KO",
+          "side": "buy",
+          "quantity": 614.0167,
+          "price": 95.988,
+          "notional": 58938.2349996
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "MSFT",
+          "side": "buy",
+          "quantity": 43.7743,
+          "price": 487.4436,
+          "notional": 21337.50237948
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "PLTR",
+          "side": "buy",
+          "quantity": 118.3158,
+          "price": 168.4742,
+          "notional": 19933.15975236
         }
       ],
       "attribution": [
@@ -2666,16 +2756,31 @@
             "technical": null,
             "fundamentals": null
           }
+        },
+        {
+          "decision_date": "2026-11-24",
+          "as_of_date": "2026-11-30",
+          "basket_return_conviction": 0.022783,
+          "basket_return_equal": 0.022783,
+          "benchmark_return": 0.022302,
+          "benchmark_symbol": "VOOG",
+          "spy_return": 0.019672,
+          "analyst_ics": {
+            "news": null,
+            "composite": null,
+            "technical": null,
+            "fundamentals": null
+          }
         }
       ]
     },
     "value": {
       "initial_capital": 1000000.0,
       "inception_date": "2026-06-10",
-      "nav": 1126440.52,
-      "cash": 50857.58,
-      "total_pnl": 126440.52000000002,
-      "total_return_pct": 0.12644052000000003,
+      "nav": 1146731.36,
+      "cash": 54014.38,
+      "total_pnl": 146731.3600000001,
+      "total_return_pct": 0.14673136000000012,
       "nav_series": [
         {
           "date": "2026-06-15",
@@ -3467,125 +3572,160 @@
           "cash": 50857.58,
           "unrealized_pnl": -80532.84,
           "realized_pnl": 206973.37
+        },
+        {
+          "date": "2026-11-24",
+          "nav": 1126440.52,
+          "cash": 50857.58,
+          "unrealized_pnl": -80532.84,
+          "realized_pnl": 206973.37
+        },
+        {
+          "date": "2026-11-25",
+          "nav": 1136219.89,
+          "cash": 50857.58,
+          "unrealized_pnl": -70753.47,
+          "realized_pnl": 206973.37
+        },
+        {
+          "date": "2026-11-26",
+          "nav": 1136219.89,
+          "cash": 50857.58,
+          "unrealized_pnl": -70753.47,
+          "realized_pnl": 206973.37
+        },
+        {
+          "date": "2026-11-27",
+          "nav": 1148388.82,
+          "cash": 50857.58,
+          "unrealized_pnl": -58584.54,
+          "realized_pnl": 206973.37
+        },
+        {
+          "date": "2026-11-30",
+          "nav": 1146731.36,
+          "cash": 54014.38,
+          "unrealized_pnl": -60982.45,
+          "realized_pnl": 207713.82
         }
       ],
       "holdings": [
         {
-          "price": 22.299999237060547,
+          "price": 23.100000381469727,
           "symbol": "T",
-          "weight": 0.08337915283755534,
+          "weight": 0.08484205736183285,
           "quantity": 4211.7336,
           "cost_basis": 99852.63,
-          "market_value": 93921.65606670226,
-          "unrealized_pnl": -5930.973933297748
+          "market_value": 97291.04776664886,
+          "unrealized_pnl": -2561.582233351146
         },
         {
-          "price": 80.0,
+          "price": 81.38999938964844,
           "symbol": "WFC",
-          "weight": 0.08327542781622267,
+          "weight": 0.0832232180502333,
           "quantity": 1172.5602,
           "cost_basis": 102260.84,
-          "market_value": 93804.81599999999,
-          "unrealized_pnl": -8456.024000000005
+          "market_value": 95434.67396232604,
+          "unrealized_pnl": -6826.16603767396
         },
         {
-          "price": 114.3499984741211,
+          "price": 117.12000274658203,
           "symbol": "C",
-          "weight": 0.08009898815646467,
+          "weight": 0.0805876543268032,
           "quantity": 789.0402,
           "cost_basis": 101872.04,
-          "market_value": 90226.7456660202,
-          "unrealized_pnl": -11645.294333979793
+          "market_value": 92412.39039116364,
+          "unrealized_pnl": -9459.64960883635
         },
         {
-          "price": 92.37000274658203,
+          "price": 93.81999969482422,
           "symbol": "SCHW",
-          "weight": 0.08002630644328651,
+          "weight": 0.07984428160218521,
           "quantity": 975.9107,
           "cost_basis": 94769.22,
-          "market_value": 90144.87403941879,
-          "unrealized_pnl": -4624.3459605812095
+          "market_value": 91559.9415761757,
+          "unrealized_pnl": -3209.278423824304
         },
         {
-          "price": 100.72000122070312,
-          "symbol": "MDT",
-          "weight": 0.0797001588716697,
-          "quantity": 891.3571,
-          "cost_basis": 83664.47,
-          "market_value": 89777.48820008239,
-          "unrealized_pnl": 6113.018200082384
-        },
-        {
-          "price": 180.00999450683594,
+          "price": 183.8699951171875,
           "symbol": "COF",
-          "weight": 0.07525585359552947,
+          "weight": 0.07550941510430575,
           "quantity": 470.9252,
           "cost_basis": 99586.0,
-          "market_value": 84771.24266513062,
-          "unrealized_pnl": -14814.757334869384
+          "market_value": 86589.01422456055,
+          "unrealized_pnl": -12996.985775439447
         },
         {
-          "price": 316.6600036621094,
-          "symbol": "JPM",
-          "weight": 0.071738396365238,
-          "quantity": 255.1918,
-          "cost_basis": 89146.3,
-          "market_value": 80809.03632254028,
-          "unrealized_pnl": -8337.26367745972
-        },
-        {
-          "price": 206.1699981689453,
+          "price": 211.99000549316406,
           "symbol": "CVX",
-          "weight": 0.0712541188983554,
+          "weight": 0.07196916556982667,
           "quantity": 389.3075,
           "cost_basis": 82099.27,
-          "market_value": 80263.52656215668,
-          "unrealized_pnl": -1835.7434378433245
+          "market_value": 82529.29906352996,
+          "unrealized_pnl": 430.0290635299607
         },
         {
-          "price": 221.97000122070312,
+          "price": 322.30999755859375,
+          "symbol": "JPM",
+          "weight": 0.07172636185970561,
+          "quantity": 255.1918,
+          "cost_basis": 89146.3,
+          "market_value": 82250.86843497315,
+          "unrealized_pnl": -6895.4315650268545
+        },
+        {
+          "price": 228.17999267578125,
           "symbol": "HON",
-          "weight": 0.07035931888656102,
+          "weight": 0.07104793803201725,
           "quantity": 357.0554,
           "cost_basis": 75903.27,
-          "market_value": 79255.58757385865,
-          "unrealized_pnl": 3352.3175738586433
+          "market_value": 81472.89855684814,
+          "unrealized_pnl": 5569.62855684814
         },
         {
-          "price": 46.45000076293945,
+          "price": 1163.800048828125,
+          "symbol": "BLK",
+          "weight": 0.07081651928902603,
+          "quantity": 69.7779,
+          "cost_basis": 81248.12,
+          "market_value": 81207.52342712403,
+          "unrealized_pnl": -40.59657287596201
+        },
+        {
+          "price": 47.25,
           "symbol": "VZ",
-          "weight": 0.06972650600141031,
+          "weight": 0.06967236694117898,
           "quantity": 1690.9098,
           "cost_basis": 72373.31,
-          "market_value": 78542.7615000618,
-          "unrealized_pnl": 6169.451500061798
+          "market_value": 79895.48805,
+          "unrealized_pnl": 7522.178050000002
         },
         {
-          "price": 48.13999938964844,
-          "symbol": "BAC",
-          "weight": 0.06623661971700621,
-          "quantity": 1549.8881,
-          "cost_basis": 96741.21,
-          "market_value": 74611.61218802337,
-          "unrealized_pnl": -22129.597811976637
-        },
-        {
-          "price": 132.19000244140625,
+          "price": 138.47999572753906,
           "symbol": "COP",
-          "weight": 0.06545544961823095,
+          "weight": 0.06735670214361883,
           "quantity": 557.7704,
           "cost_basis": 81943.95,
-          "market_value": 73731.67053774414,
-          "unrealized_pnl": -8212.279462255858
+          "market_value": 77240.04260894776,
+          "unrealized_pnl": -4703.907391052242
         },
         {
-          "price": 336.0799865722656,
+          "price": 48.63999938964844,
+          "symbol": "BAC",
+          "weight": 0.06574038080048239,
+          "quantity": 1549.8881,
+          "cost_basis": 96741.21,
+          "market_value": 75386.55623802338,
+          "unrealized_pnl": -21354.65376197663
+        },
+        {
+          "price": 355.1300048828125,
           "symbol": "UNH",
-          "weight": 0.05834477640688027,
+          "weight": 0.060561032417917264,
           "quantity": 195.5544,
           "cost_basis": 75903.27,
-          "market_value": 65721.92012614745,
-          "unrealized_pnl": -10181.349873852552
+          "market_value": 69447.23502685546,
+          "unrealized_pnl": -6456.034973144546
         }
       ],
       "trades": [
@@ -4636,6 +4776,22 @@
           "quantity": 523.2531,
           "price": 46.3168,
           "notional": 24235.409182080002
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "MDT",
+          "side": "sell",
+          "quantity": 891.3571,
+          "price": 94.6926,
+          "notional": 84404.92132745999
+        },
+        {
+          "date": "2026-11-30",
+          "symbol": "BLK",
+          "side": "buy",
+          "quantity": 69.7779,
+          "price": 1164.3819,
+          "notional": 81248.12378001
         }
       ],
       "attribution": [
@@ -5034,15 +5190,30 @@
             "technical": null,
             "fundamentals": null
           }
+        },
+        {
+          "decision_date": "2026-11-24",
+          "as_of_date": "2026-11-30",
+          "basket_return_conviction": 0.012881,
+          "basket_return_equal": 0.012881,
+          "benchmark_return": 0.014088,
+          "benchmark_symbol": "VOOV",
+          "spy_return": 0.019672,
+          "analyst_ics": {
+            "news": null,
+            "composite": null,
+            "technical": null,
+            "fundamentals": null
+          }
         }
       ]
     }
   },
   "fund": {
     "initial_capital": 2000000.0,
-    "nav": 2056312.37,
-    "total_pnl": 56312.37000000011,
-    "total_return_pct": 0.028156185000000056,
+    "nav": 2097551.41,
+    "total_pnl": 97551.41000000015,
+    "total_return_pct": 0.04877570500000007,
     "notes": [
       {
         "period": "2026-06-15/2026-07-20",
